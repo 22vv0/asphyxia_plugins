@@ -1,9 +1,9 @@
 # DanceDanceRevolution
 
-**Plugin Version:** 3.2.1a
+**Plugin Version:** 3.2.2
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=mdx&expanded=true).
 
-**Supported game versions:** WORLD (2026032400)
+**Supported game versions:** WORLD (2026042100)
 
 **Required Asphyxia Core version** [1.50c](https://github.com/asphyxia-core/asphyxia-core.github.io/releases/tag/v1.50) and above
 
@@ -16,22 +16,16 @@ Changelog
 
 ### WORLD
 
-- WORLD LEAGUE 14 (Duration: 11/14-12/12)
-
-### WORLD LEAGUE fixes
-
-- Player's season data are now being kept instead of being overwritten every time a new season starts
-- Fixed bug where players' previous class aren't carried over to the next running season
-- Fixed silver class demotion rank border not being set properly
-- Fixed silver class promotion and demotion score borders being swapped
-
-### Fixes
-
-- Fixed World/Area/Machine chart hiscores not saving for non-existent records
+- Updated songs list (EXTRA SAVIOR, GALAXY BRAVE, LEAGUE benefits, default songs, new challenge charts, etc)
+- Started 13th WORLD LEAGUE (10/01/26 - 10/28/26)
+- Added event data: EXTRA SAVIOR WORLD - The 1st MUSIC CREATOR AUDITION CHALLENGE
+- Added event data: EXTRA SAVIOR WORLD - The 5th MUSIC CREATOR AUDITION
+- Added event data: GALAXY BRAVE - LUMINOUS
+- Added PREMIUM CUSTOMIZER 「不知火フレア」
 
 ### WebUI
 
-- Added `Profile > League Data` page — check your League data from seasons 11 and above (**that is** if they haven't been overwritten yet)
+- Fix `Profile > Course Data` page responsiveness
 
 musicdb.xml Usage Guide
 ===========

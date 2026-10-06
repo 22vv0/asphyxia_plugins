@@ -58,6 +58,8 @@ export const SONGS_WORLD = [
 	{ mcode: 38888, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [3, 8, 10, 14, 0, 0, 8, 10, 14, 0] },
 	{ mcode: 38909, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [2, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
 	{ mcode: 38910, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [4, 8, 12, 15, 0, 0, 8, 12, 15, 0] },
+	{ mcode: 38915, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [4, 6, 12, 14, 0, 0, 6, 12, 14, 0] },
+	{ mcode: 38917, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 12, 15, 0] },
 	
 	// galaxy brave
 	{ mcode: 38642, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [4, 8, 12, 15, 17, 0, 8, 12, 15, 17] },
@@ -71,20 +73,22 @@ export const SONGS_WORLD = [
 	{ mcode: 38834, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [6, 10, 14, 16, 18, 0, 10, 14, 16, 18] },
 	{ mcode: 38854, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [4, 8, 12, 15, 17, 0, 8, 12, 15, 17] },
 	{ mcode: 38858, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [5, 11, 14, 16, 18, 0, 11, 14, 17, 18] },
-
+	{ mcode: 38914, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [3, 7, 11, 14, 17, 0, 7, 11, 14, 17] },
+	
 	// world league
-	{ mcode: 38600, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [4, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
 	{ mcode: 38630, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 11, 15, 0] },
 	{ mcode: 38732, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 7, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38631, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 14, 0, 0, 6, 12, 14, 0] },
-	{ mcode: 38725, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 5, 11, 16, 0, 0, 5, 11, 17, 0] },
+	{ mcode: 38725, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [2, 5, 11, 16, 0, 0, 5, 11, 17, 0] },
 	{ mcode: 38699, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [3, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
 	{ mcode: 38698, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 5, 9, 15, 0, 0, 5, 9, 15, 0] },
 	{ mcode: 38792, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [4, 9, 13, 16, 0, 0, 9, 13, 16, 0] },
+	{ mcode: 38787, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 7, 11, 14, 0, 0, 7, 11, 14, 0] },
 	
 	// ex-world league
 	{ mcode: 38622, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 7, 12, 15, 0, 0, 7, 12, 15, 0] },
 	{ mcode: 38629, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 12, 16, 0, 0, 7, 12, 16, 0] },
+	{ mcode: 38600, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
 	
 	// mystical reunion
 	{ mcode: 38746, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [4, 8, 14, 16, 0, 0, 8, 14, 16, 0] },
@@ -179,11 +183,11 @@ export const SONGS_WORLD = [
 
 	// default songs (+ misc)
 	{ mcode: 38707, limited_ary: [0, -1, -1, -1, -1, -1, -1, -1, -1, -1], diffLv: [6, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
-	{ mcode: 38663, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 13, 0, 0, 7, 10, 13, 0] },
-	{ mcode: 38660, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 8, 12, 0, 0, 4, 8, 12, 0] },
-	{ mcode: 38688, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 11, 14, 0, 0, 7, 11, 14, 0] },
-	{ mcode: 38672, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 4, 9, 13, 0, 0, 4, 9, 13, 0] },
-	{ mcode: 38662, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 5, 8, 13, 0, 0, 4, 8, 13, 0] },
+	{ mcode: 38663, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [3, 7, 10, 13, 16, 0, 7, 10, 13, 16] },
+	{ mcode: 38660, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [1, 4, 8, 12, 15, 0, 4, 8, 12, 15] },
+	{ mcode: 38688, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [3, 7, 11, 14, 17, 0, 7, 11, 14, 17] },
+	{ mcode: 38672, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [2, 4, 9, 13, 16, 0, 4, 9, 13, 16] },
+	{ mcode: 38662, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [2, 5, 8, 13, 15, 0, 4, 8, 13, 15] },
 	{ mcode: 38731, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 3, 9, 13, 0, 0, 3, 9, 12, 0] },
 	{ mcode: 38722, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 6, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38704, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 9, 12, 0, 0, 4, 9, 12, 0] },
@@ -253,6 +257,7 @@ export const SONGS_WORLD = [
 	{ mcode: 38899, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 8, 12, 0, 0, 4, 8, 12, 0] },
 	{ mcode: 38908, limited_ary: [0, 0, 0, 0, 0, -1, 0, 0, 0, 0], diffLv: [2, 6, 11, 14, 14, 0, 6, 12, 15, 14] },
 	{ mcode: 38907, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 10, 13, 0, 0, 4, 10, 13, 0] },
+	{ mcode: 38913, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 6, 11, 14, 0, 0, 5, 11, 14, 0] },
 ]
 
 export const SONGS_OVERRIDE_WORLD = [
@@ -388,6 +393,9 @@ export const SONGS_OVERRIDE_WORLD = [
 	{ mcode: 37316, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 7, 10, 13, 0, 0, 6, 11, 13, 0] },
 	{ mcode: 37949, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38401, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [5, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
+	{ mcode: 38148, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 10, 13, 0, 6, 10, 13, 0] },
+	{ mcode: 38085, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 6, 10, 12, 0, 6, 10, 13, 0] },
+	{ mcode: 37869, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 14, 0, 7, 10, 14, 0] },
 
 	// Removed songs
 	{ mcode: 38273, limited_ary: [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1], diffLv: [3, 5, 9, 12, 0, 0, 5, 9, 11, 0] },
@@ -1393,6 +1401,39 @@ export const EVENTS_WORLD = [
 	{ id: 668, no: 1, cond: 500000, rwrd: 38910, type: 25 },
 	{ id: 669, no: 2, cond: 1000000, rwrd: 38910, type: 25 },
 	{ id: 670, no: 3, cond: 2000000, rwrd: 38910, type: 25 },
+
+	{ id: 671, no: 0, cond: 20, rwrd: 38663, type: 27 },
+	{ id: 672, no: 0, cond: 20, rwrd: 38660, type: 27 },
+	{ id: 673, no: 0, cond: 20, rwrd: 38662, type: 27 },
+	{ id: 674, no: 0, cond: 20, rwrd: 38672, type: 27 },
+	{ id: 675, no: 0, cond: 20, rwrd: 38688, type: 27 },
+
+	{ id: 676, no: 4, cond: 3000000, rwrd: 38663, type: 25 },
+	{ id: 677, no: 4, cond: 3000000, rwrd: 38660, type: 25 },
+	{ id: 678, no: 4, cond: 3000000, rwrd: 38662, type: 25 },
+	{ id: 679, no: 0, cond: 1, rwrd: 1259, type: 201, dep: [676, 677, 678] },
+	{ id: 680, no: 4, cond: 3000000, rwrd: 38672, type: 25, dep: [676, 677, 678] },
+	{ id: 681, no: 0, cond: 1, rwrd: 1259, type: 201, dep: [680] },
+	{ id: 682, no: 4, cond: 3000000, rwrd: 38688, type: 25, dep: [680] },
+
+	{ id: 683, no: 0, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 684, no: 1, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 685, no: 2, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 686, no: 3, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 687, no: 4, cond: 1, rwrd: 38914, type: 90 },
+
+	{ id: 688, no: 0, cond: 21, rwrd: 38915, type: 27 },
+	{ id: 689, no: 0, cond: 21, rwrd: 38917, type: 27 },
+
+	{ id: 690, no: 0, cond: 1, rwrd: 38915, type: 25 },
+	{ id: 691, no: 1, cond: 500000, rwrd: 38915, type: 25 },
+	{ id: 692, no: 2, cond: 1000000, rwrd: 38915, type: 25 },
+	{ id: 693, no: 3, cond: 2000000, rwrd: 38915, type: 25 },
+
+	{ id: 694, no: 0, cond: 1, rwrd: 38917, type: 25 },
+	{ id: 695, no: 1, cond: 500000, rwrd: 38917, type: 25 },
+	{ id: 696, no: 2, cond: 1000000, rwrd: 38917, type: 25 },
+	{ id: 697, no: 3, cond: 2000000, rwrd: 38917, type: 25 },
 ]
 
 export const LEAGUE_SEASON = 14
@@ -1934,6 +1975,47 @@ export const GALAXY_BRAVE = [
 				pointer: 4,
 				pointerType: 3,
 				mcode: 38858,
+				defaultFlare: 5,
+				difficultyTarget: [0, 0, 0, 0, 1]
+			}
+		]
+	},
+	{
+		id: 12,
+		trials: [
+			{
+				pointer: 0,
+				pointerType: 1,
+				mcode: 38148,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 1,
+				pointerType: 1,
+				mcode: 38085,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 2,
+				pointerType: 1,
+				mcode: 37869,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+
+			},
+			{
+				pointer: 3,
+				pointerType: 2,
+				mcode: 38914,
+				defaultFlare: 5,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 4,
+				pointerType: 3,
+				mcode: 38914,
 				defaultFlare: 5,
 				difficultyTarget: [0, 0, 0, 0, 1]
 			}
