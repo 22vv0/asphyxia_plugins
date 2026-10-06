@@ -1,9 +1,9 @@
 # DanceDanceRevolution
 
-**Plugin Version:** 3.2.2
+**Plugin Version:** 3.2.3
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=mdx&expanded=true).
 
-**Supported game versions:** WORLD (2026042100)
+**Supported game versions:** WORLD (2026052600)
 
 **Required Asphyxia Core version** [1.50c](https://github.com/asphyxia-core/asphyxia-core.github.io/releases/tag/v1.50) and above
 
@@ -16,16 +16,9 @@ Changelog
 
 ### WORLD
 
-- Updated songs list (EXTRA SAVIOR, GALAXY BRAVE, LEAGUE benefits, default songs, new challenge charts, etc)
-- Started 13th WORLD LEAGUE (10/01/26 - 10/28/26)
-- Added event data: EXTRA SAVIOR WORLD - The 1st MUSIC CREATOR AUDITION CHALLENGE
-- Added event data: EXTRA SAVIOR WORLD - The 5th MUSIC CREATOR AUDITION
-- Added event data: GALAXY BRAVE - LUMINOUS
-- Added PREMIUM CUSTOMIZER 「不知火フレア」
-
-### WebUI
-
-- Fix `Profile > Course Data` page responsiveness
+- Updated songs list (EXTRA SAVIOR, GALAXY BRAVE, Platinum songs, default songs, new challenge charts, etc)
+- Added event data: EXTRA SAVIOR WORLD - The 6th MUSIC CREATOR AUDITION
+- Added event data: GALAXY BRAVE - ROCK
 
 musicdb.xml Usage Guide
 ===========
