@@ -78,19 +78,19 @@ async function saveScores(refid: string, hiScoreInfo: any, songId: number, style
   let pcbid = hiScoreInfo.pcbid
   let dancerName = hiScoreInfo.dancerName
 
-  // Hiscore cleanup - save new PB ghostId instead of overwriting existing ghostData 
+  // Hiscore cleanup - save new PB ghostId instead of overwriting existing ghostData
   let hiScoreWorld1 = await DB.FindOne<HiScoreWorld>(null, {collection: 'hiscore3', slot: 1, songId: songId, style: style, difficulty: difficulty})
-  if(hiScoreWorld1 && hiScoreCheck >= hiScoreWorld1.score) {
+  if(!hiScoreWorld1 || hiScoreCheck >= hiScoreWorld1.score) {
     await DB.Upsert<HiScoreWorld>(refid, {collection: "hiscore3", slot: 1, songId, style, difficulty}, { $set: { country, region, customerCode, companyCode, locationId, pcbid, dancerName, score: hiScoreCheck, rank, clearKind, ghostId }});
   }
 
   let hiScoreArea1 = await DB.FindOne<HiScoreWorld>(null, {collection: 'hiscore3', slot: 2, locationId: locationId, songId: songId, style: style, difficulty: difficulty})
-  if(hiScoreArea1 && hiScoreCheck >= hiScoreArea1.score) {
+  if(!hiScoreArea1 || hiScoreCheck >= hiScoreArea1.score) {
     await DB.Upsert<HiScoreWorld>(refid, {collection: "hiscore3", slot: 2, locationId, songId, style, difficulty}, { $set: { country, region, customerCode, companyCode, pcbid, dancerName, score: hiScoreCheck, rank, clearKind, ghostId }});
   }
 
   let hiScoreMachine1 = await DB.FindOne<HiScoreWorld>(null, {collection: 'hiscore3', slot: 3, locationId: locationId, pcbid: pcbid, songId: songId, style: style, difficulty: difficulty})
-  if(hiScoreMachine1 && hiScoreCheck >= hiScoreMachine1.score) {
+  if(!hiScoreMachine1 || hiScoreCheck >= hiScoreMachine1.score) {
     await DB.Upsert<HiScoreWorld>(refid, {collection: "hiscore3", slot: 3, locationId, pcbid, songId, style, difficulty}, { $set: { country, region, customerCode, companyCode, dancerName, score: hiScoreCheck, rank, clearKind, ghostId }});
   }
 }
