@@ -25,6 +25,10 @@ Changelog
 - Fixed silver class demotion rank border not being set properly
 - Fixed silver class promotion and demotion score borders being swapped
 
+### Fixes
+
+- Fixed World/Area/Machine chart hiscores not saving for non-existent records
+
 ### WebUI
 
 - Added `Profile > League Data` page — check your League data from seasons 11 and above (**that is** if they haven't been overwritten yet)
