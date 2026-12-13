@@ -79,12 +79,10 @@ export const SONGS_WORLD = [
 	{ mcode: 38918, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [3, 7, 12, 14, 18, 0, 7, 12, 14, 18] },
 	
 	// world league
-	{ mcode: 38630, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 11, 15, 0] },
-	{ mcode: 38732, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 7, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38631, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 14, 0, 0, 6, 12, 14, 0] },
 	{ mcode: 38725, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [2, 5, 11, 16, 0, 0, 5, 11, 17, 0] },
-	{ mcode: 38699, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [3, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
-	{ mcode: 38698, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 5, 9, 15, 0, 0, 5, 9, 15, 0] },
+	{ mcode: 38699, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
+	{ mcode: 38698, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [2, 5, 9, 15, 0, 0, 5, 9, 15, 0] },
 	{ mcode: 38792, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [4, 9, 13, 16, 0, 0, 9, 13, 16, 0] },
 	{ mcode: 38787, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 7, 11, 14, 0, 0, 7, 11, 14, 0] },
 	
@@ -92,6 +90,8 @@ export const SONGS_WORLD = [
 	{ mcode: 38622, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 7, 12, 15, 0, 0, 7, 12, 15, 0] },
 	{ mcode: 38629, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 12, 16, 0, 0, 7, 12, 16, 0] },
 	{ mcode: 38600, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
+	{ mcode: 38630, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 11, 15, 0] },
+	{ mcode: 38732, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 14, 0, 0, 6, 10, 14, 0] },
 	
 	// mystical reunion
 	{ mcode: 38746, limited_ary: [2, 2, 2, 2, -1, -1, 2, 2, 2, -1], diffLv: [4, 8, 14, 16, 0, 0, 8, 14, 16, 0] },
@@ -1465,7 +1465,7 @@ export const EVENTS_WORLD = [
 	{ id: 712, no: 3, cond: 2000000, rwrd: 38916, type: 25 },
 ]
 
-export const LEAGUE_SEASON = 14
+export const LEAGUE_SEASON = 15
 export const LEAGUE_GOLD_BORDER_MCODE = 0
 export const LEAGUE_WORLD = [
 	{
@@ -1556,6 +1556,15 @@ export const LEAGUE_WORLD = [
 		start: BigInt(Date.parse('14 Nov 2026 01:00:00 GMT')),
 		end: BigInt(Date.parse('12 Dec 2026 08:00:00 GMT')),
 		summary: BigInt(Date.parse('12 Dec 2026 09:00:00 GMT')),
+		advanceBorder: [150000, 175000, 500000]
+	},
+	{
+		id: 15,
+		name: "第15回 WORLD LEAGUE",
+		nameEng: "The 15th WORLD LEAGUE",
+		start: BigInt(Date.parse('13 Dec 2026 01:00:00 GMT')),
+		end: BigInt(Date.parse('11 Jan 2027 08:00:00 GMT')),
+		summary: BigInt(Date.parse('11 Jan 2027 09:00:00 GMT')),
 		advanceBorder: [150000, 175000, 500000]
 	}
 ]

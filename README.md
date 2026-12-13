@@ -32,6 +32,7 @@ Changelog
 
 ### Misc
 
+- WORLD LEAGUE 15 (2026/12/13 - 2027/01/11)
 - Fixed WORLD LEAGUE bug causing login issues
 
 musicdb.xml Usage Guide
