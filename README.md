@@ -16,6 +16,16 @@ Changelog
 
 ### WORLD
 
+#### 2026042100
+
+- Updated songs list (EXTRA SAVIOR, GALAXY BRAVE, LEAGUE benefits, default songs, new challenge charts, etc)
+- Added event data: EXTRA SAVIOR WORLD - The 1st MUSIC CREATOR AUDITION CHALLENGE
+- Added event data: EXTRA SAVIOR WORLD - The 5th MUSIC CREATOR AUDITION
+- Added event data: GALAXY BRAVE - LUMINOUS
+- Added PREMIUM CUSTOMIZER 「不知火フレア」
+
+#### 2026052600
+
 - Updated songs list (EXTRA SAVIOR, GALAXY BRAVE, Platinum songs, default songs, new challenge charts, etc)
 - Added event data: EXTRA SAVIOR WORLD - The 6th MUSIC CREATOR AUDITION
 - Added event data: GALAXY BRAVE - ROCK
