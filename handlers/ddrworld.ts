@@ -590,7 +590,14 @@ export const playerdataload: EPR = async (info, data, send) => {
     let leagueInfo = await DB.FindOne<LeagueWorld>(refid, {collection: 'league3', current: true})
     if(!leagueInfo) {
       // if current league data has no 'current,' add it -- atp only one league data exists
-      await DB.Upsert<LeagueWorld>(refid, {collection: 'league3'}, {$set: {current: true}})
+      await DB.Upsert<LeagueWorld>(refid, {collection: 'league3', id: curLeague.id}, {$set: {
+        class: resultClass,
+        rankNum: rank,
+        score: score,
+        playCount: playCount,
+        ended: ended,
+        current: true
+      }})
       leagueInfo = await DB.FindOne<LeagueWorld>(refid, {collection: 'league3', current: true})
     }
     rank = leagueInfo.rankNum

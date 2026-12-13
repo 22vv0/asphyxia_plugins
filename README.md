@@ -30,6 +30,10 @@ Changelog
 - Added event data: EXTRA SAVIOR WORLD - The 6th MUSIC CREATOR AUDITION
 - Added event data: GALAXY BRAVE - ROCK
 
+### Misc
+
+- Fixed WORLD LEAGUE bug causing login issues
+
 musicdb.xml Usage Guide
 ===========
 

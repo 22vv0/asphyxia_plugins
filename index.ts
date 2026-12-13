@@ -331,6 +331,9 @@ export function register() {
 }
 
 async function updateWorldLeague() {
+  // dec 2026 - remove league data with no id (dumbass)
+  await DB.Remove<LeagueWorld>(null, {collection: 'league3', id: { $exists: false } })
+  
   for(const league of LEAGUE_WORLD) {
     for(const leagueClass of [1,2,3]) {
       let curLeagueRes = await DB.FindOne<LeagueResultWorld>({collection: 'leagueresult3', id: league.id, class: leagueClass })
