@@ -103,7 +103,8 @@ export async function getDateCodeInit() {
     "6a4b3e8a_8ab548": 20260707, "6a4f1ee9_79ef18": 20260714, "6a6aea05_7a56a8": 20260804,
     "6a86d4da_7a8748": 20260825, "6a8fe2c4_7aa1e8": 20260901, "6aa256e6_7ad708": 20260915,
     "6ab4b41a_7ad8c8": 20260929, "6ac4e43b_7ad8d8": 20261013, "6adae954_7c5308": 20261027,
-    "6aebf3e0_7caa98": 20261110, "6afe4283_7cadd8": 20261124
+    "6aebf3e0_7caa98": 20261110, "6afe4283_7cadd8": 20261124, "6b10ce6a_7ee638": 20261208,
+    "6b1a5e0a_7ee6b8": 20261211
 
   }
   let bufOffset = 60

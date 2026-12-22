@@ -1,6 +1,6 @@
 SOUND VOLTEX
 ===
-**Plugin Version:** fork-7.2.3
+**Plugin Version:** fork-7.2.4
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=kfc&expanded=true).
 
 **Supported game versions:**
@@ -10,7 +10,7 @@ SOUND VOLTEX
 - HEAVENLY HAVEN (2019020600)
 - VIVID WAVE (2020122200)
 - EXCEED GEAR (2025120900)
-- ∇ (2026111000)
+- ∇ (2026121100)
 
 **Required Asphyxia Core version** [1.50d](https://github.com/asphyxia-core/asphyxia-core.github.io/releases/tag/v1.50d) or above
 
@@ -25,13 +25,15 @@ SOUND VOLTEX
 
 ### ∇
 
-- Added VALKYRIE GENERATOR Vol.21
-- Added ability to change crew voice
+- Added December weekly stamp sheets
+- Started rank match season 4 (ARENA, point system)
+- Added ARENA STATION set 4
+- Added new login unlock/s: BPL S6 original songs (W1-W4)
+- Updated BLASTER GATE list: BPL S6 original songs (W1-W4)
 
 ### Misc
 
-- Added datecodes to PE lookup func
-- Added new datecode customization item id limits for 261110
+- Enabled `Advanced Input Check` in test menu
 
 ---
 ## Todo:

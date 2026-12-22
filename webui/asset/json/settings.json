@@ -41,7 +41,7 @@
             "html": "<div class=\"control is-expanded\"><div class=\"select\"><select type=\"text\" name=\"nblArenaStation\"></select></div>",
             "name": "ARENA STATION set [∇]",
             "desc": "Choose which set of ARENA STATION items are available for purchase during ARENA rank season",
-            "options": ["None", "Set 1", "Set 2", "Set 3"]
+            "options": ["None", "Set 1", "Set 2", "Set 3", "Set 4"]
         }
     ]
 }

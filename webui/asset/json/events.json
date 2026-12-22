@@ -1584,17 +1584,22 @@
             "name": "BEMANI PRO LEAGUE -SEASON 6-! Original Song",
             "version": [
                 20261124,
-                20261124
+                20261124,
+                20261208,
+                20261208
             ],
             "start": [
                 20261126,
-                20261203
+                20261203,
+                20261210,
+                20261217
             ],
             "desc": "Songs revealed for the BEMANI PRO LEAGUE Season 6 sightread challenges.<br>Toggle to have the songs from their corresponding week unlocked on the next login.<br>Otherwise, the songs are still unlockable through BLASTER GATE.",
             "info": [
                 "Week 1 song: '[mid:2434]'",
-                "Week 2 song: '[mid:2435]'"
-                
+                "Week 2 song: '[mid:2435]'",
+                "Week 3 song: '[mid:2436]'",
+                "Week 4 song: '[mid:2437]'"           
             ]
         }
     ],

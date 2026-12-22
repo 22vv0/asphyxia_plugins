@@ -111,8 +111,11 @@ export const BLASTER_GATE7 = [
   ],
   [
     // bpls6
-    243423, 243523
-  ]
+    243423, 243523, 243623, 243723
+  ],
+  // bpls6 upcoming
+  // [    
+  // ]
 ]
 
 export const LICENSED_SONGS7 = LICENSED_SONGS6.concat([
@@ -1047,18 +1050,20 @@ export const EVENT_ITEMS7 = {
   "holodorisub_4": ['916'],
   "bpls6_1": ['2434'],
   "bpls6_2": ['2435'],
+  "bpls6_3": ['2436'],
+  "bpls6_4": ['2437'],
 }
 
 // rule: 0 score 1 point 2 vote
 // rank_match_target: 0 arena 1 single 2 mega
 export const CURRENT_ARENA7 = {
-  season: 3,
-  rule: 0,
-  rank_match_target: 2,
-  time_start: BigInt(Date.parse('1 Oct 2026 08:00:00 GMT')),
-  time_end: BigInt(Date.parse('26 Oct 2026 15:59:59 GMT')),
-  shop_start: BigInt(Date.parse('1 Oct 2026 08:00:00 GMT')),
-  shop_end: BigInt(Date.parse('26 Oct 2026 15:59:59 GMT'))
+  season: 4,
+  rule: 1,
+  rank_match_target: 0,
+  time_start: BigInt(Date.parse('17 Dec 2026 08:00:00 GMT')),
+  time_end: BigInt(Date.parse('12 Jan 2027 15:59:59 GMT')),
+  shop_start: BigInt(Date.parse('17 Dec 2026 08:00:00 GMT')),
+  shop_end: BigInt(Date.parse('12 Jan 2027 15:59:59 GMT'))
 }
 
 // catalog_id, catalog_type, price, item_type, item_id, param 
@@ -1112,6 +1117,25 @@ export const ARENA_STATION_ITEMS7 = {
       [1, 1, 2000, 1, 1534, 1],
     ],
     version: 20260929
+  },
+  'Set 4': {
+    items: [
+      [1, 1, 1250, 11, 29, 1],
+      [1, 1, 1250, 11, 83, 1],
+      [1, 1, 2000, 1, 2509, 1],
+      [1, 1, 2000, 1, 2569, 1],
+      [1, 1, 2000, 1, 3504, 1],
+      [1, 1, 2000, 1, 3592, 1],
+      [1, 1, 8000, 0, 269, 8],
+      [1, 1, 4000, 0, 581, 8],
+      [1, 1, 2000, 0, 662, 8],
+      [1, 1, 8000, 0, 697, 8],
+      [1, 1, 8000, 0, 623, 8],
+      [1, 1, 4000, 0, 353, 8],
+      [1, 1, 4000, 0, 152, 8],
+      [1, 1, 2000, 0, 770, 8]
+    ],
+    version: 20261208
   }
 }
 
