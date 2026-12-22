@@ -52,7 +52,8 @@ export const FLAGS7 = [
   'OVER_POWER_ENABLE',
   'APIPAGENE_ENABLE',
   'MUSIC_LEVEL_AVERAGE_SCORE_ENABLE',
-  'CLOUD_LINK_ENABLE'
+  'CLOUD_LINK_ENABLE',
+  'ADVANCED_INPUT_CHECK_TEST_MENU_ENABLE'
 ]
 
 export const BLASTER_GATE7 = [
@@ -107,6 +108,10 @@ export const BLASTER_GATE7 = [
   [
     // puct
     196923, 197723, 197623, 197123, 197523, 197323, 197423, 197023, 197223
+  ],
+  [
+    // bpls6
+    243423, 243523
   ]
 ]
 
@@ -932,6 +937,50 @@ export const UNLOCK_EVENTS7 = {
           stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
           stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 11/30～12/6',
           stprwrd: '0:r:x138 1:p:1000 5:b:500 10:r:210 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 140,
+          stps: 10030,
+          version: 20261124,
+          start: 20261207,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]12/7~12/13の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 12/7～12/13',
+          stprwrd: '0:r:x139 1:p:1000 5:b:500 10:r:211 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 141,
+          stps: 10030,
+          version: 20261124,
+          start: 20261214,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]12/14~12/20の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 12/14～12/20',
+          stprwrd: '0:r:x140 1:p:1000 5:b:500 10:d:32 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 142,
+          stps: 10030,
+          version: 20261124,
+          start: 20261221,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]12/21~12/27の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 12/21～12/27',
+          stprwrd: '0:r:x141 1:p:1000 5:b:500 10:r:212 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 143,
+          stps: 10030,
+          version: 20261124,
+          start: 20261228,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]12/28~1/3の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 12/28～1/3',
+          stprwrd: '0:r:x142 1:p:1000 5:b:500 10:r:213 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
         }
       ]
     }
@@ -995,7 +1044,9 @@ export const EVENT_ITEMS7 = {
   "holodorisub_1": ['913'],
   "holodorisub_2": ['914'],
   "holodorisub_3": ['915'],
-  "holodorisub_4": ['916']
+  "holodorisub_4": ['916'],
+  "bpls6_1": ['2434'],
+  "bpls6_2": ['2435'],
 }
 
 // rule: 0 score 1 point 2 vote
@@ -2067,6 +2118,20 @@ export const EXTENDS7 = [
     params: [
       0, 0, 0, 20, 0,
       BLASTER_GATE7[6].join(' '),
+      '',
+      '',
+      '',
+      '',
+    ],
+  },
+  {
+    version: 20261124,
+    start: 20261126,
+    id: 1,
+    type: 18,
+    params: [
+      0, 0, 0, 20, 0,
+      BLASTER_GATE7[7].join(' '),
       '',
       '',
       '',

@@ -1576,6 +1576,26 @@
                 "[subbgid:915]",
                 "[subbgid:916]"
             ]
+        },
+        {
+            "id": "bpls6",
+            "type": "gift",
+            "enabled": true,
+            "name": "BEMANI PRO LEAGUE -SEASON 6-! Original Song",
+            "version": [
+                20261124,
+                20261124
+            ],
+            "start": [
+                20261126,
+                20261203
+            ],
+            "desc": "Songs revealed for the BEMANI PRO LEAGUE Season 6 sightread challenges.<br>Toggle to have the songs from their corresponding week unlocked on the next login.<br>Otherwise, the songs are still unlockable through BLASTER GATE.",
+            "info": [
+                "Week 1 song: '[mid:2434]'",
+                "Week 2 song: '[mid:2435]'"
+                
+            ]
         }
     ],
     "flags": [
