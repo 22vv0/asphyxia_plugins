@@ -250,7 +250,8 @@ $(document).ready(async function() {
         [20260825, 0, 0, 0, 916, 0, 2388, 199, 0],
         [20260901, 0, 0, 59, 946, 114, 0, 200, 0],
         [20260915, 0, 0, 0, 964, 0, 0, 0, 0],
-        [20261110, 0, 0, 69, 974, 124, 0, 210, 0]
+        [20261110, 0, 0, 69, 974, 124, 0, 210, 0],
+        [20261221, 0, 0, 0, 1003, 0, 2428, 211, 0]
     ].filter(lim => lim[0] <= finDateCode).forEach(lim => {
         lim.forEach((l, ind) => {
             if(l !== 0) finalLim[ind] = l
@@ -266,6 +267,7 @@ $(document).ready(async function() {
         $('#bplpro').attr('hidden', 'true')
         $('#valgene').attr('hidden', 'true')
         $('#customize').attr('hidden', 'true')
+        $('#blasterpass').attr('hidden', 'true')
     } else if (currentVersion === 2) {
         $('#apica').attr('hidden', 'true')
         $('#skillt').attr('hidden', 'true')
@@ -274,6 +276,7 @@ $(document).ready(async function() {
         $('#bplpro').attr('hidden', 'true')
         $('#valgene').attr('hidden', 'true')
         $('#customize').attr('hidden', 'true')
+        $('#blasterpass').attr('hidden', 'true')
     } else if (currentVersion === 3) {
         $('#apica').attr('hidden', 'true')
         $('#skillt').attr('hidden', 'true')
@@ -282,11 +285,13 @@ $(document).ready(async function() {
         $('#bplpro').attr('hidden', 'true')
         $('#valgene').attr('hidden', 'true')
         $('#customize').attr('hidden', 'true')
+        $('#blasterpass').attr('hidden', 'true')
     } else if (currentVersion === 4 || currentVersion === 5) {
         $('#bplsupport').attr('hidden', 'true')
         $('#bplpro').attr('hidden', 'true')
         $('#valgene').attr('hidden', 'true')
         $('#customize').attr('hidden', 'true')
+        if(currentVersion === 4) $('#blasterpass').attr('hidden', 'true')
     }
 
     await $.getJSON("static/asset/json/course_data.json", function(json) {
@@ -553,11 +558,10 @@ $(document).ready(async function() {
         }
         $('[name="sysBG"]').html(sysbghtml);
         $('[name="sysBG"]').val(sysbgId);        
+
+        $('[name="blasterPass"]').attr('checked', (currentProfile?.blasterPass ?? 1) === 1)
     })
     
-
-    
-
     $('#bgm_pre').append(
         $('<div class="buttons">').append(
             $('<button class="button is-primary" type="button" id="play_bgm">')
@@ -631,7 +635,6 @@ $(document).ready(async function() {
         var duration = parseInt($('#custom_1').prop('duration'));
         var percent = currentTime / duration * 100;
     });
-
 
     $('#version_select').change(function() {
         const urlParams = new URLSearchParams(location.search);

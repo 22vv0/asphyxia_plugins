@@ -51,4 +51,6 @@ export interface Profile {
 
   bplSupport: number;
   creatorItem: number;
+
+  blasterPass: number;
 }

@@ -5064,6 +5064,151 @@
             "value": 974,
             "type": "normal",
             "name": "オンディーヌの泪"
+        },
+        {
+            "value": 975,
+            "type": "video",
+            "name": "V"
+        },
+        {
+            "value": 976,
+            "type": "video",
+            "name": "ピアノ協奏曲第１番”蠍火”"
+        },
+        {
+            "value": 977,
+            "type": "video",
+            "name": "灼熱Beach Side Bunny"
+        },
+        {
+            "value": 978,
+            "type": "video",
+            "name": "ΕΛΠΙΣ 01"
+        },
+        {
+            "value": 979,
+            "type": "video",
+            "name": "ΕΛΠΙΣ 02"
+        },
+        {
+            "value": 980,
+            "type": "video",
+            "name": "Plan 8 01"
+        },
+        {
+            "value": 981,
+            "type": "video",
+            "name": "Plan 8 02"
+        },
+        {
+            "value": 982,
+            "type": "video",
+            "name": "m1dy Deluxe"
+        },
+        {
+            "value": 983,
+            "type": "video",
+            "name": "か・し・ま・し☆PUMP UP！ 01"
+        },
+        {
+            "value": 984,
+            "type": "video",
+            "name": "か・し・ま・し☆PUMP UP！ 02"
+        },
+        {
+            "value": 985,
+            "type": "video",
+            "name": "刃図羅 01"
+        },
+        {
+            "value": 986,
+            "type": "video",
+            "name": "刃図羅 02"
+        },
+        {
+            "value": 987,
+            "type": "video",
+            "name": "Amazing Mirage 01"
+        },
+        {
+            "value": 988,
+            "type": "video",
+            "name": "Amazing Mirage 02"
+        },
+        {
+            "value": 989,
+            "type": "video",
+            "name": "R∞tage 01"
+        },
+        {
+            "value": 990,
+            "type": "video",
+            "name": "R∞tage 02"
+        },
+        {
+            "value": 991,
+            "type": "video",
+            "name": "EROICA 01"
+        },
+        {
+            "value": 992,
+            "type": "video",
+            "name": "EROICA 02"
+        },
+        {
+            "value": 993,
+            "type": "video",
+            "name": "Chewingood!!!"
+        },
+        {
+            "value": 994,
+            "type": "video",
+            "name": "禊 01"
+        },
+        {
+            "value": 995,
+            "type": "video",
+            "name": "禊 02"
+        },
+        {
+            "value": 996,
+            "type": "video",
+            "name": "禊 03"
+        },
+        {
+            "value": 997,
+            "type": "video",
+            "name": "儚キ戀ノ幻想譚 01"
+        },
+        {
+            "value": 998,
+            "type": "video",
+            "name": "儚キ戀ノ幻想譚 02"
+        },
+        {
+            "value": 999,
+            "type": "video",
+            "name": "SOLAR ECLIPSE 01"
+        },
+        {
+            "value": 1000,
+            "type": "video",
+            "name": "SOLAR ECLIPSE 02"
+        },
+        {
+            "value": 1001,
+            "type": "video",
+            "name": "⁽⁽ଘ( ˙꒳˙ )ଓ⁾⁾ beyond reason 01"
+        },
+        {
+            "value": 1002,
+            "type": "video",
+            "name": "⁽⁽ଘ( ˙꒳˙ )ଓ⁾⁾ beyond reason 02"
+        },
+        {
+            "value": 1003,
+            "type": "video",
+            "name": "⁽⁽ଘ( ˙꒳˙ )ଓ⁾⁾ beyond reason 03"
         }
     ],
     "bgm": [
@@ -15124,6 +15269,166 @@
         {
             "value": 2388,
             "name": "おしゃべりかなで 010 4"
+        },
+        {
+            "value": 2389,
+            "name": "菱宮 津軽（IIDX）01 1"
+        },
+        {
+            "value": 2390,
+            "name": "菱宮 津軽（IIDX）01 2"
+        },
+        {
+            "value": 2391,
+            "name": "菱宮 津軽（IIDX）01 3"
+        },
+        {
+            "value": 2392,
+            "name": "菱宮 津軽（IIDX）01 4"
+        },
+        {
+            "value": 2393,
+            "name": "菱宮 津軽（IIDX）02 1"
+        },
+        {
+            "value": 2394,
+            "name": "菱宮 津軽（IIDX）02 2"
+        },
+        {
+            "value": 2395,
+            "name": "菱宮 津軽（IIDX）02 3"
+        },
+        {
+            "value": 2396,
+            "name": "菱宮 津軽（IIDX）02 4"
+        },
+        {
+            "value": 2397,
+            "name": "菱宮 津軽（IIDX）03 1"
+        },
+        {
+            "value": 2398,
+            "name": "菱宮 津軽（IIDX）03 2"
+        },
+        {
+            "value": 2399,
+            "name": "菱宮 津軽（IIDX）03 3"
+        },
+        {
+            "value": 2400,
+            "name": "菱宮 津軽（IIDX）03 4"
+        },
+        {
+            "value": 2401,
+            "name": "菱宮 津軽（IIDX）04 1"
+        },
+        {
+            "value": 2402,
+            "name": "菱宮 津軽（IIDX）04 2"
+        },
+        {
+            "value": 2403,
+            "name": "菱宮 津軽（IIDX）04 3"
+        },
+        {
+            "value": 2404,
+            "name": "菱宮 津軽（IIDX）04 4"
+        },
+        {
+            "value": 2405,
+            "name": "菱宮 津軽（IIDX）05 1"
+        },
+        {
+            "value": 2406,
+            "name": "菱宮 津軽（IIDX）05 2"
+        },
+        {
+            "value": 2407,
+            "name": "菱宮 津軽（IIDX）05 3"
+        },
+        {
+            "value": 2408,
+            "name": "菱宮 津軽（IIDX）05 4"
+        },
+        {
+            "value": 2409,
+            "name": "菱宮 津軽（IIDX）06 1"
+        },
+        {
+            "value": 2410,
+            "name": "菱宮 津軽（IIDX）06 2"
+        },
+        {
+            "value": 2411,
+            "name": "菱宮 津軽（IIDX）06 3"
+        },
+        {
+            "value": 2412,
+            "name": "菱宮 津軽（IIDX）06 4"
+        },
+        {
+            "value": 2413,
+            "name": "菱宮 津軽（IIDX）07 1"
+        },
+        {
+            "value": 2414,
+            "name": "菱宮 津軽（IIDX）07 2"
+        },
+        {
+            "value": 2415,
+            "name": "菱宮 津軽（IIDX）07 3"
+        },
+        {
+            "value": 2416,
+            "name": "菱宮 津軽（IIDX）07 4"
+        },
+        {
+            "value": 2417,
+            "name": "菱宮 津軽（IIDX）08 1"
+        },
+        {
+            "value": 2418,
+            "name": "菱宮 津軽（IIDX）08 2"
+        },
+        {
+            "value": 2419,
+            "name": "菱宮 津軽（IIDX）08 3"
+        },
+        {
+            "value": 2420,
+            "name": "菱宮 津軽（IIDX）08 4"
+        },
+        {
+            "value": 2421,
+            "name": "菱宮 津軽（IIDX）09 1"
+        },
+        {
+            "value": 2422,
+            "name": "菱宮 津軽（IIDX）09 2"
+        },
+        {
+            "value": 2423,
+            "name": "菱宮 津軽（IIDX）09 3"
+        },
+        {
+            "value": 2424,
+            "name": "菱宮 津軽（IIDX）09 4"
+        },
+        {
+            "value": 2425,
+            "name": "菱宮 津軽（IIDX）10 1"
+        },
+        {
+            "value": 2426,
+            "name": "菱宮 津軽（IIDX）10 2"
+        },
+        {
+            "value": 2427,
+            "name": "菱宮 津軽（IIDX）10 3"
+        },
+        {
+            "value": 2428,
+            "name": "菱宮 津軽（IIDX）10 4"
         }
     ],
     "akaname": [

@@ -1370,8 +1370,6 @@ export const load: EPR = async (info, data, send) => {
     const bplPro = (profile.bplSupport > 10) ? true : false
     profile.bplSupport = profile.bplSupport ? profile.bplSupport % 10 : 0;
 
-    let blasterpass = U.GetConfig('use_blasterpass') ? 1 : 0;
-
     var tempItem = U.GetConfig('unlock_all_navigators') ? unlockNavigators(items, version) : items;
     tempItem = U.GetConfig('unlock_all_appeal_cards') ? unlockAppealCards(tempItem, version) : tempItem;
     tempItem = removeStampItems(tempItem)
@@ -1389,7 +1387,6 @@ export const load: EPR = async (info, data, send) => {
       params,
       skill,
       currentTime,
-      blasterpass,
       code: IDToCode(profile.id),
       arena,
       valgeneTicket,
@@ -1397,6 +1394,7 @@ export const load: EPR = async (info, data, send) => {
       bplPro,
       weeklyMusic,
       variant,
+      blasterPass: profile?.blasterPass ?? 1,
       ...profile,
     });
   }
@@ -1531,7 +1529,9 @@ export const create: EPR = async (info, data, send) => {
     maxWeekChain: 0,
 
     bplSupport: 0,
-    creatorItem: 1
+    creatorItem: 1,
+
+    blasterPass: 1
   };
 
   await DB.Upsert(refid, { collection: 'profile', version}, profile);
