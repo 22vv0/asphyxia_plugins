@@ -41,6 +41,7 @@ SOUND VOLTEX
 #### 2026122101
 
 - Added PREMIUM GENERATOR (beatmania IIDX 菱宮 津軽)
+- Added X-TRIBUTE login unlock toggles
 - Added new login unlock/s: BPL S6 original songs (W5)
 - Updated BLASTER GATE list: BPL S6 original songs (W5 - will appear at 12/31)
 

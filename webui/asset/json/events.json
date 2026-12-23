@@ -1604,6 +1604,31 @@
                 "Week 4 song: '[mid:2437]'",
                 "Week 5 song: '[mid:2438]'"
             ]
+        },
+        {
+            "id": "xtribute",
+            "type": "cross_online",
+            "enabled": true,
+            "name": "X-TRIBUTE",
+            "version": [
+                20261221,
+                20261221,
+                20261221,
+                20261221
+            ],
+            "start": [
+                20261224,
+                20261224,
+                20261224,
+                20261224
+            ],
+            "desc": "Crossover event between SOUND VOLTEX ∇ and beatmania IIDX 34 ZINRAI. Since it's difficult to replicate such crossover event in Asphyxia, you can just toggle the corresponding SOUND VOLTEX songs' option to automatically unlock them on your next login.",
+            "info": [
+                "Song 1: [mid:2492]",
+                "Song 2: [mid:2491]",
+                "Song 3: [mid:2490]",
+                "Song 4: [mid:2489]"
+            ]
         }
     ],
     "flags": [
