@@ -1055,9 +1055,9 @@ export const EVENT_ITEMS7 = {
   "bpls6_4": ['2437'],
   "bpls6_5": ['2438'],
   "xtribute_1": ['2492'],
-  "xtribute_1": ['2491'],
-  "xtribute_1": ['2490'],
-  "xtribute_1": ['2489'],
+  "xtribute_2": ['2491'],
+  "xtribute_3": ['2490'],
+  "xtribute_4": ['2489'],
 }
 
 // rule: 0 score 1 point 2 vote
