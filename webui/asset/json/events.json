@@ -1629,6 +1629,32 @@
                 "Song 3: [mid:2490]",
                 "Song 4: [mid:2489]"
             ]
+        },
+        {
+            "id": "clapswap",
+            "type": "cross_online",
+            "enabled": true,
+            "name": "CLAP & SWAP! with SDVX",
+            "version": [
+                20261221
+            ],
+            "start": [
+                20261228
+            ],
+            "desc": "Crossover event between SOUND VOLTEX ∇ and jubeat U'nit. For SDVX, players can unlock [mid:2495] from jubeat.",
+            "info": [
+                "Unlock [mid:2495]"
+            ]
+        },
+        {
+            "id": "2027apica",
+            "type": "gift_ap",
+            "enabled": true,
+            "name": "New Year 2027 Appeal Card",
+            "version": 20261221,
+            "start": 20270101,
+            "desc": "Login to SDVX to get this appeal card.",
+            "info": "Toggle this option to enable/disable this gift."
         }
     ],
     "flags": [

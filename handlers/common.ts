@@ -9,7 +9,7 @@ import { FLAGS6, COURSES6, EXTENDS6, APRILFOOLSSONGS, VALKYRIE_SONGS, LICENSED_S
 } from '../data/exg';
 import { FLAGS7, COURSES7, EXTENDS7, LICENSED_SONGS7, CURRENT_ARENA7, ARENA_STATION_ITEMS7, 
           VALGENE7, APIGENE7, INFORMATION7, UNLOCK_EVENTS7, EGSONGS_LOCKED, MUSIC_OVERRIDE7,
-          GAMEOVER_CHARA7, GAMEOVER_IFS, QUIZ7, VOICES7
+          GAMEOVER_CHARA7, GAMEOVER_IFS, QUIZ7, VOICES7, DEMOLOOP_INFORMATION
 } from '../data/nbl';
 import { getVersion, checkVerStart, getRandomIntInclusive } from '../utils';
 import { PluginSettings } from '../models/settings';
@@ -449,6 +449,11 @@ export const common: EPR = async (info, data, send) => {
                 }
               }
             }
+          }
+        }
+        if(String(version) in DEMOLOOP_INFORMATION) {
+          for(const info of DEMOLOOP_INFORMATION[String(version)]) {
+            if(checkVerStart(0, 0, info.start, date)) flags.push(`DEMOLOOP_INFORMATION\t${info.str}`)
           }
         }
         courses = COURSES7.filter(course => version >= course.version);

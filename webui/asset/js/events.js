@@ -4,7 +4,7 @@ var versionText = ['', 'BOOTH', 'INFINTE INFECTION', 'GRAVITY WARS', 'HEAVENLY H
 let date = new Date();
 let musicDb;
 let customData
-const strType = {'gift': 0, 'gift_subbg': 18} 
+const strType = {'cross_online' : 0, 'gift': 0, 'gift_subbg': 18} 
 
 $.getJSON("static/asset/json/music_db.json", function(json) {
     musicDb = json;

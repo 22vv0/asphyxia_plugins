@@ -56,6 +56,15 @@ export const FLAGS7 = [
   'ADVANCED_INPUT_CHECK_TEST_MENU_ENABLE'
 ]
 
+export const DEMOLOOP_INFORMATION = {
+  "20261221": [
+    { start: 20261221, str: 'info/261221_demo_paseli_campaign.png' },
+    { start: 20261224, str: 'info/261224_info_generator.png info/demo_info_frame.png' },
+    { start: 20261224, str: 'info/261224_info_xtribute.png info/demo_info_frame.png' },
+    { start: 20261228, str: 'info/261228_info_jubeat.png info/demo_info_frame.png' }
+  ]
+}
+
 export const BLASTER_GATE7 = [
   [
     // bpls3
@@ -985,6 +994,50 @@ export const UNLOCK_EVENTS7 = {
           stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
           stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 12/28～1/3',
           stprwrd: '0:r:x142 1:p:1000 5:b:500 10:r:213 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 144,
+          stps: 10030,
+          version: 20261221,
+          start: 20270104,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]1/4~1/10の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 1/4～1/10',
+          stprwrd: '0:r:x143 1:p:1000 5:b:500 10:r:214 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 145,
+          stps: 10030,
+          version: 20261221,
+          start: 20270111,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]1/11~1/17の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 1/11～1/17',
+          stprwrd: '0:r:x144 1:p:1000 5:b:500 10:r:215 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 146,
+          stps: 10030,
+          version: 20261221,
+          start: 20270118,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]1/18~1/24の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 1/18～1/24',
+          stprwrd: '0:r:x145 1:p:1000 5:b:500 10:r:216 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
+        },
+        {
+          stmpid: 147,
+          stps: 10030,
+          version: 20261221,
+          start: 20270125,
+          stmpHdJ: '[sz:22][c:DAC491]▽ウィークリースタンプボーナス!',
+          stmpFtJ: '[sz:22]1/25~1/31の間、ポルテを遊ぶとスタンプを獲得できます',
+          stmpHd: '[sz:22][c:DAC491]SPECIAL STAMP BONUS',
+          stmpFt: '[sz:22]YOU CAN GET A STAMP AND BONUS! :)[br:5]TERM: 1/25～1/31',
+          stprwrd: '0:r:x146 1:p:1000 5:b:500 10:r:217 11:p:1000 15:b:500 20:p:5000 21:p:1000 25:b:500 30:p:5000'
         }
       ]
     }
@@ -1058,6 +1111,8 @@ export const EVENT_ITEMS7 = {
   "xtribute_2": ['2491'],
   "xtribute_3": ['2490'],
   "xtribute_4": ['2489'],
+  "clapswap_1": ['2495'],
+  "2027apica": ['6514']
 }
 
 // rule: 0 score 1 point 2 vote

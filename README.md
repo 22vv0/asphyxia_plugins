@@ -1,6 +1,6 @@
 SOUND VOLTEX
 ===
-**Plugin Version:** fork-7.2.4
+**Plugin Version:** fork-7.2.4a
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=kfc&expanded=true).
 
 **Supported game versions:**
@@ -25,31 +25,14 @@ SOUND VOLTEX
 
 ### ∇
 
-#### 2026112400
+- Added January weekly stamp sheets
+- Added DEMOLOOP_INFORMATION data (starting from version 261221)
+- Added song unlock toggle: CLAP & SWAP! with SDVX
+- Added appeal card unlock toggle: 2027 New Year Apica
 
-- Added December weekly stamp sheets
-- Added new login unlock/s: BPL S6 original songs (W1-W2)
-- Updated BLASTER GATE list: BPL S6 original songs (W1-W2)
+### WebUI
 
-#### 2026120800/2026121100
-
-- Started rank match season 4 (ARENA, point system)
-- Added ARENA STATION set 4
-- Added new login unlock/s: BPL S6 original songs (W3-W4)
-- Updated BLASTER GATE list: BPL S6 original songs (W3-W4)
-
-#### 2026122101
-
-- Added PREMIUM GENERATOR (beatmania IIDX 菱宮 津軽)
-- Added X-TRIBUTE login unlock toggles
-- Added new login unlock/s: BPL S6 original songs (W5)
-- Updated BLASTER GATE list: BPL S6 original songs (W5 - will appear at 12/31)
-
-### Misc
-
-- Removed `Use BLASTER PASS` plugin setting. Now set per-profile in Customization page.
-- Enabled `Advanced Input Check` in test menu
-- Fix Asphyxia crashes when adding appeal card records that do not have textures included during WebUI asset update
+- Fix substituteString not being used for cross_online type events
 
 ---
 ## Todo:
